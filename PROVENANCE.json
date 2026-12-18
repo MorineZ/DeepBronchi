@@ -1,0 +1,21 @@
+{
+  "source_release": "Airway AI v1.0 (2026-08-28)",
+  "source_archive": "releases/v1.0/source/airway-ai-v1.0-source.tar.gz",
+  "source_archive_sha256": "6a3967a997830d3e4d391cee65d69ba3996fb63aa5486851b75a3c1378790c1b",
+  "weight_source": "releases/v1.0/models/val_best_035.ckpt",
+  "weight_sha256": "dc8efc869042d09530d34082652e24b59b590c5ce422334e1dc3e33743bfccdb",
+  "architecture": "unet, head1=s_d, dds_channels=[32,64,128]",
+  "changes": [
+    "Extract only required v1.0 model blocks; preserve state_dict layout and evaluation forward",
+    "Keep v1.0 airway inference operations",
+    "Add recursive discovery, per-series DICOM handling, CPU support, per-case errors and geometry checks",
+    "Exclude optional Lungmask and web interface",
+    "Add spawn-based per-GPU case sharding, device validation and unified failure-aware summary",
+    "Combine existing model blocks, strict checkpoint loader and inference operations in one standalone Python file",
+    "Add single-case DICOM/NIfTI API and CLI; explicit Series UID selection; optional probability output; reject existing outputs"
+  ],
+  "weight_file": "Local only: weights/model_weight.ckpt (excluded from Git and release archives)",
+  "package_name": "DeepBronchi",
+  "target_repository": "https://github.com/MorineZ/DeepBronchi",
+  "weights_included": false
+}

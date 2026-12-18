@@ -1,0 +1,5 @@
+# Python 3.11; versions from the v1.0 deployment environment.
+torch==2.6.0
+numpy==1.26.4
+scipy==1.15.2
+SimpleITK==2.4.1
